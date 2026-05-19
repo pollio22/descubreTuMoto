@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¿Qué Moto Eres?</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <p class="eyebrow">Test divertido</p>
+      <h1>Sube una foto y descubre <span>qué moto serías</span></h1>
+      <p class="subtitle">Elige una imagen de tu galería y te asignamos una moto según su estilo.</p>
+
+      <label for="imageInput" class="upload-btn">Seleccionar imagen</label>
+      <input id="imageInput" type="file" accept="image/*" />
+
+      <div class="preview-wrap hidden" id="previewWrap">
+        <img id="preview" alt="Vista previa" />
+      </div>
+
+      <button id="analyzeBtn" class="analyze-btn" disabled>Descubrir mi moto</button>
+
+      <section id="result" class="result hidden" aria-live="polite">
+        <h2 id="bikeName"></h2>
+        <p id="bikeDesc"></p>
+        <p id="bikeConfidence"></p>
+        <div class="result-images">
+          <figure>
+            <figcaption>Tu imagen</figcaption>
+            <img id="userResultImage" alt="Imagen subida por el usuario" />
+          </figure>
+          <figure>
+            <figcaption>Moto resultado</figcaption>
+            <img id="bikeResultImage" alt="Imagen de la moto sugerida" />
+          </figure>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
